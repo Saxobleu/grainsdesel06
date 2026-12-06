@@ -1201,3 +1201,53 @@ a.etiquette[href]:focus-visible {
 .recette-texte ol {
     padding-left: 1.4rem;
 }
+
+/* Atelier à plusieurs fiches (chocolat.html) : sommaire + une section par recette */
+.recette-sommaire ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.recette-sommaire a {
+    display: inline-block;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid var(--color-accent-cyan);
+    border-radius: 999px;
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.recette-sommaire a:hover,
+.recette-sommaire a:focus-visible {
+    background: var(--color-accent-cyan);
+    color: var(--color-bg-dark);
+}
+
+.recette-section {
+    scroll-margin-top: 100px;
+    margin-bottom: 2.5rem;
+}
+
+.recette-section > h2 {
+    margin-bottom: 0.8rem;
+    color: var(--color-accent-green);
+    font-family: var(--font-headings);
+    font-size: 1.5rem;
+}
+
+.recette-haut {
+    max-width: 760px;
+    margin: -1rem auto 0;
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+.recette-nombre {
+    margin: -0.4rem 0 0.8rem;
+    color: var(--color-text-muted);
+}
