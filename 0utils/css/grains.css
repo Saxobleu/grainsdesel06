@@ -1251,3 +1251,8 @@ a.etiquette[href]:focus-visible {
     margin: -0.4rem 0 0.8rem;
     color: var(--color-text-muted);
 }
+
+/* Ancre de retour en haut : laisse la place du bandeau fixe */
+.recette-ancre {
+    scroll-margin-top: 110px;
+}
