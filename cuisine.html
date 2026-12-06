@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cuisine d'ici et d'ailleurs - Grains de SEL</title>
+    <meta name="description" content="Ateliers cuisine de Grains de SEL 06 à Saint-Cézaire-sur-Siagne : chocolats, aubergines, galettes des rois, sirops de fruits.">
+    <link rel="canonical" href="https://grainsdesel06.fr/cuisine.html">
+    <link rel="shortcut icon" href="0utils/img/Logo-SEL.ico" type="image/x-icon">
+    <link rel="stylesheet" href="0utils/css/grains.css?v=20261206-5">
+    <link rel="stylesheet" href="0utils/css/finance.css?v=20260716-1">
+
+</head>
+<body class="finance-page">
+    <header class="main-header">
+        <div class="logo-container"><img src="0utils/img/Logo_avec_texte_V2_0.png" alt="Grains de SEL Logo" class="site-logo"></div>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="mentions.html">Mentions</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main-layout">
+        <section class="sidebar-left">
+            <div class="calendar-widget finance-calendar-widget">
+                <div class="calendar-header">
+                    <button id="prev-month" class="cal-btn" aria-label="Mois précédent">◀</button><h3 id="calendar-title" class="font-heading"></h3><button id="next-month" class="cal-btn" aria-label="Mois suivant">▶</button>
+                </div>
+                <div class="calendar-weekdays"><div>Lun</div><div>Mar</div><div>Mer</div><div>Jeu</div><div>Ven</div><div>Sam</div><div>Dim</div></div>
+                <div class="calendar-relative-wrapper">
+                    <div id="calendar-grid" class="calendar-grid"></div>
+                    <div class="calendar-overlay-text">survoler un point pour voir l'image,<br>cliquer pour la fixer.</div>
+                </div>
+            </div>
+        </section>
+        <section class="content-center">
+            <div id="finance-calendar-preview" class="finance-calendar-preview">
+                <button id="close-preview" class="finance-preview-close" aria-label="Fermer">×</button>
+                <a id="finance-preview-link" href="#">
+                    <img id="finance-preview-img" src="" alt="Aperçu de l'activité">
+                </a>
+            </div>
+            <section class="finance-introduction">
+                <h1>Cuisine d'ici et d'ailleurs</h1>
+                <!-- PAGE EN CONSTRUCTION : texte d'introduction à ajouter ici. -->
+            </section>
+
+            <!-- [SOUS-TITRE] : ÉTIQUETTES DES ATELIERS (dessins de Marianne : 4 aujourd'hui, 8 à terme)
+                 - Ouvrir un atelier : ajouter href="nom-de-la-page.html" dans sa balise <a>
+                   (sans href, l'étiquette s'affiche mais n'est pas cliquable).
+                 - Ajouter un atelier : déposer l'image PNG (fond transparent) dans 0utils/img,
+                   copier une ligne ci-dessous, changer le nom du fichier et le texte alt. -->
+            <nav class="atelier-buttons" aria-label="Ateliers cuisine">
+                <a class="etiquette" href="chocolat.html"><img src="0utils/img/atelier-chocolats.png" alt="Atelier Chocolats" width="600" height="205" loading="lazy"></a>
+                <a class="etiquette" href="aubergine.html"><img src="0utils/img/atelier-aubergines.png" alt="Atelier Aubergines" width="600" height="204" loading="lazy"></a>
+                <a class="etiquette"><img src="0utils/img/atelier-galettes.png" alt="Atelier Galettes des rois" width="600" height="207" loading="lazy"></a>
+                <a class="etiquette"><img src="0utils/img/atelier-sirops.png" alt="Atelier Sirops de fruits" width="600" height="206" loading="lazy"></a>
+            </nav>
+        </section>
+        <section class="sidebar-right"><div class="gallery-grid">
+                <img src="0utils/img/sel_chemins_de_sante.jpeg" alt="Chemins de santé">
+                <a href="cuisine.html" ><img src="0utils/img/sel_cuisineici_ailleurs.jpeg" alt="Cuisine d'ici et d'ailleurs"></a>
+                <a href="finance.html" ><img src="0utils/img/sel_gestion_patrimoine.jpeg" alt="Gestion de patrimoine"></a>
+                <img src="0utils/img/sel_loisirs_creatifs.jpeg" alt="Loisirs créatifs">
+        </div></section>
+    </main>
+    <script src="0utils/js/grains.js?v=20261206-1"></script>
+</body>
+</html>

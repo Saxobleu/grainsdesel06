@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grainsdesel06.fr/sitemap.xml

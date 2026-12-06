@@ -3,7 +3,22 @@
    Fichier : ante.css
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@400;500&display=swap');
+/* Polices hébergées sur le site (plus d'appel à Google Fonts, RGPD).
+   Fichiers variables : un seul fichier couvre toutes les graisses. */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/inter-latin.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/roboto-latin.woff2') format('woff2');
+}
 
 /* --------------------------------------------------------------------------
    [SOUS-TITRE] : VARIABLES GLOBALES & THÈME
@@ -1036,4 +1051,153 @@ body {
         color: inherit;
         text-decoration: none;
     }
+}
+
+
+/* --------------------------------------------------------------------------
+   [SOUS-TITRE] : ÉTIQUETTES DES ATELIERS (page Cuisine) - ajout 06/12/2026
+   Images PNG de Marianne. La grille passe seule de 4 à 8 étiquettes.
+   -------------------------------------------------------------------------- */
+.atelier-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.etiquette,
+.etiquette img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.etiquette {
+    border-radius: var(--radius-medium);
+    transition: transform 0.2s ease;
+}
+
+/* Seules les étiquettes avec un lien (href) réagissent au survol */
+a.etiquette[href]:hover,
+a.etiquette[href]:focus-visible {
+    transform: scale(1.04);
+}
+
+a.etiquette[href]:focus-visible {
+    outline: 3px solid var(--color-accent-cyan);
+    outline-offset: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   [SOUS-TITRE] : PAGE MENTIONS LÉGALES - ajout 06/12/2026
+   -------------------------------------------------------------------------- */
+.legal-layout {
+    display: block;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.legal-page h1 {
+    margin-bottom: 1rem;
+    color: var(--color-primary-orange);
+    font-family: var(--font-headings);
+    font-size: 2rem;
+}
+
+.legal-page h2 {
+    margin: 1.8rem 0 0.6rem;
+    color: var(--color-accent-green);
+    font-family: var(--font-headings);
+    font-size: 1.25rem;
+}
+
+.legal-page p,
+.legal-page li {
+    margin-bottom: 0.6rem;
+    line-height: 1.6;
+}
+
+.legal-page ul {
+    padding-left: 1.25rem;
+}
+
+.legal-page a {
+    color: #65d5ff;
+}
+
+.legal-page a:hover,
+.legal-page a:focus {
+    color: var(--color-primary-orange);
+}
+
+.legal-page .legal-spirit {
+    padding: 1rem 1.25rem;
+    border-left: 4px solid var(--color-accent-cyan);
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: var(--radius-small);
+}
+
+/* --------------------------------------------------------------------------
+   [SOUS-TITRE] : PAGES RECETTES (aubergine, chocolat) - ajout 06/12/2026
+   La fiche de Marianne est affichée telle quelle ; version texte dépliable.
+   -------------------------------------------------------------------------- */
+.recette h1 {
+    margin-bottom: 1rem;
+    color: var(--color-primary-orange);
+    font-family: var(--font-headings);
+    font-size: 2rem;
+}
+
+.recette-retour {
+    margin-bottom: 0.6rem;
+    font-size: 0.95rem;
+}
+
+.recette-fiche {
+    display: block;
+    max-width: 760px;
+    margin: 0 auto 1.25rem;
+}
+
+.recette-fiche img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-medium);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.recette-texte {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    padding: 0.8rem 1.1rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-small);
+    line-height: 1.55;
+}
+
+.recette-texte summary {
+    cursor: pointer;
+    color: var(--color-accent-cyan);
+    font-family: var(--font-headings);
+    font-weight: 600;
+}
+
+.recette-texte h2 {
+    margin: 1rem 0 0.4rem;
+    color: var(--color-accent-green);
+    font-family: var(--font-headings);
+    font-size: 1.2rem;
+}
+
+.recette-texte h3 {
+    margin: 0.9rem 0 0.3rem;
+    color: var(--color-primary-orange);
+    font-size: 1rem;
+}
+
+.recette-texte ul,
+.recette-texte ol {
+    padding-left: 1.4rem;
 }
